@@ -1,0 +1,9 @@
+DB/*.db
+DB/*.db-journal
+reports/
+.env
+*.env
+*.key
+*.pem
+__pycache__/
+*.pyc
